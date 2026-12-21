@@ -1,109 +1,122 @@
 <div align="center">
-<h1><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=F7F7F7&pause=500&size=25&center=false&vCenter=true&width=900&height=50&lines=&#10022+Hi!+Whats+Up+👋;&#10022+My+name+is+Ahmad+Rozaq+Ubadillah+👋;&#10022+I'm+a+Web+FullStack+Developer%2C+from+Indonesia.;;"></h1>
+
+<!-- SVG Favicon / Brand Mark -->
+<img src="public/favicon.svg" alt="Raqanzaa Logo" width="72" height="72" />
+
+# Raqanzaa. — Personal Portfolio
+
+**Ahmad Rozaq Ubaidillah** · Full-Stack Web Developer  
+Building responsive, scalable web applications & enterprise systems (SIMRS) with clean architecture and AI-assisted workflows.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-raqanzaa.github.io%2Fportfolio-2dd4bf?style=for-the-badge&logo=githubpages&logoColor=0f172a)](https://raqanzaa.github.io/portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Raqanzaa-0f172a?style=for-the-badge&logo=github&logoColor=2dd4bf)](https://github.com/Raqanzaa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmadrozaq-0f172a?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/ahmadrozaq/)
+
 </div>
 
-<h3 align="left">🪐 About Me</h3>
+---
 
+## ✨ Overview
 
-<p align="left">
-🔭 I’m currently developing and maintaining a <b>SIMRS</b> as a <b>Full Stack Developer</b>.
+This repository hosts my personal developer portfolio website, designed with a dark **Slate & Teal/Cyan** theme, smooth scroll animations, and responsive layouts across mobile and desktop.
+
+### Highlights
+- **Interactive Hero & Profile** — Animated focus typography (`TrueFocusText`), responsive mobile-first layout, and quick CV download/preview.
+- **About & Experience** — Overview of full-stack engineering, **Hospital Information Systems (SIMRS)**, Electronic Medical Records (ERM), BSrE digital signatures, and dynamic reporting.
+- **Projects Showcase** — Curated portfolio of web and UI/UX projects.
+- **Journey & Skills** — Career timeline and categorized technical stack.
+- **Contact Form** — Direct messaging powered by EmailJS.
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/React_19-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite_6-0f172a?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite 6" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-0f172a?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0f172a?style=flat-square&logo=framer&logoColor=2dd4bf" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/EmailJS-0f172a?style=flat-square&logo=minutemailer&logoColor=22d3ee" alt="EmailJS" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-0f172a?style=flat-square&logo=githubpages&logoColor=f8fafc" alt="GitHub Pages" />
 </p>
 
-<p align="left">
-🎯 My goal is to deliver functional, scalable, and sustainable digital solutions.
+| Category | Packages |
+| :--- | :--- |
+| **Core** | `react`, `react-dom`, `vite`, `@vitejs/plugin-react` |
+| **Styling** | `tailwindcss` (v4), `@tailwindcss/vite`, `@material-tailwind/html` |
+| **Animations** | `framer-motion`, `aos` |
+| **Contact & Deploy** | `emailjs-com`, `gh-pages` |
+
+---
+
+## 📁 Project Structure
+
+```text
+portfolio/
+├── public/
+│   ├── cv.html                  # Printable / downloadable CV page
+│   └── favicon.svg              # Custom R. monogram SVG favicon
+├── src/
+│   ├── assets/                  # Profile photos & project previews
+│   ├── components/
+│   │   ├── animation/           # ProfileCard & TrueFocusText components
+│   │   ├── Navbar.jsx
+│   │   ├── HomeSection.jsx
+│   │   ├── AboutSection.jsx
+│   │   ├── ProjectSection.jsx
+│   │   ├── JourneySection.jsx
+│   │   ├── SkillSection.jsx
+│   │   └── ContactSection.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Raqanzaa/portfolio.git
+cd portfolio
+
+# 2. Install dependencies
+npm install
+
+# 3. Start local development server
+npm run dev
+
+# 4. Build for production
+npm run build
+
+# 5. Deploy to GitHub Pages
+npm run deploy
+```
+
+---
+
+## 📬 Connect with Me
+
+<p>
+  <a href="https://raqanzaa.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-raqanzaa.github.io-2dd4bf?style=flat-square&logo=googlechrome&logoColor=0f172a" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmadrozaq/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ahmad_Rozaq-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/a.rozaq_u/">
+    <img src="https://img.shields.io/badge/Instagram-@a.rozaq__u-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:ahmadrozaq34@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ahmadrozaq34@gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=2dd4bf" alt="Email" />
+  </a>
 </p>
 
-<p align="left">
-🌱 Always learning and exploring new technologies to sharpen my skills.
-</p>
-
-<br>
-
-<h3 align="left">🤝 Connect with Me</h3>
+---
 
 <div align="center">
-<a href="https://id.linkedin.com/in/ahmadrozaq" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-</a>
-<a href="mailto:your-email@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
-</a>
-<a href="https://www.instagram.com/a.rozaq_u/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" />
-</a>
-<a href="https://wa.me/6283849826116" target="_blank">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="whatsapp" />
-</a>
-</div>
-
-<br>
-
-<h3 align="left">🛠 Languages & Tools</h3>
-
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript" title="JavaScript" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="typescript" title="TypeScript" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react" title="React" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="nextjs" title="Next.js" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs" title="Node.js" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="50" alt="php" title="PHP" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="50" alt="laravel" title="Laravel" />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" height="50" alt="codeigniter" title="CodeIgniter" />
-<!-- <img width="12" /> -->
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" title="Python" /> -->
-<img width="12" />
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django" title="Django" /> -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="postgresql" title="PostgreSQL" />
-<!-- <img width="12" /> -->
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle" title="Oracle" /> -->
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="docker" title="Docker" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="50" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="50" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="50" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="50" alt="tailwindcss logo"  />
-</p>
-
-<br><br>
-
-<h3 align="left">📊 GitHub Analytics</h3>
-
-<div align="center">
-<a href="https://github.com/Raqanzaa">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raqanzaa&theme=react&fire=7F3FBF&background=0D1117" alt="Streak Stats" width="50%" />
-</a>
-<br>
-<a href="https://github.com/Raqanzaa">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raqanzaa&theme=react" alt="Profile Details" width="70%" />
-</a>
-</div>
-
-<div align="center">
-<a href="https://github.com/Raqanzaa">
-<img src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=raqanzaa&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" />
-</a>
-<a href="https://github.com/Raqanzaa">
-<img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=raqanzaa&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" />
-</a>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raqanzaa&custom_title=Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true" width="100%" />
+  <sub>Built with React, Tailwind CSS & Framer Motion · © Ahmad Rozaq Ubaidillah</sub>
 </div>
